@@ -29,7 +29,7 @@
 
 <article id="tr">
 <h1>Uçucu — Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 29 Ekim 2026</p>
+<p class="date">Son güncelleme: 28 Kasım 2026</p>
 <p>Uçucu, uçucu ekibin kendi planını düzenli tutması ve istediği yakınlarıyla paylaşması için yapılmış bir uygulamadır. Hesap açmazsın; adını, e-postanı ya da telefon numaranı istemeyiz. Reklam yoktur, seni uygulamalar ya da siteler arasında izlemeyiz; hiçbir veri satılmaz ya da üçüncü taraflarla pazarlama için paylaşılmaz.</p>
 
 <h2>Telefonunda kalanlar</h2>
@@ -45,17 +45,21 @@
 <p>Bir yakınını eklersen, planının onun göreceği kısmı telefonunda şifrelenir ve sunucumuz üzerinden onun telefonuna gider. Sunucu yalnız şifreli içeriği ve rastgele kimlikleri görür; içeriği açacak anahtar yalnız iki telefonda bulunur. Davetler en çok 24 saat geçerlidir. "Paylaşımı kes" dediğinde sunucudaki kayıt silinir.</p>
 
 <h2>Canlı uçuş takibi (isteğe bağlı)</h2>
-<p>Canlı takip açıkken planındaki uçuş bacakları (uçuş numarası, kalkış ve varış meydanı, planlı saatler) rastgele bir kimlikle sunucumuza gönderilir. Adın, sicilin, ekibin, otelin ve eve varış süren gönderilmez. Sunucu bu uçuşların durumunu (kalkış, iniş, rötar) Flightradar24'ten yalnız uçuş numarası ve tarihle sorar.</p>
+<p>Canlı takip açıkken planındaki uçuş bacakları (uçuş numarası, kalkış ve varış meydanı, planlı saatler) ve hangi bacağın eve dönüş uçuşu olduğu rastgele bir kimlikle sunucumuza gönderilir; kilit ekranı kartı yalnız o uçuşta açılır. Adın, sicilin, ekibin, otelin ve eve varış süren gönderilmez. Sunucu bu uçuşların durumunu (kalkış, iniş, rötar) Flightradar24'ten yalnız uçuş numarası ve tarihle sorar.</p>
 <p>Takip eden yakının telefonu, rötar bildirimi ve kilit ekranı kartı alabilmek için Apple'ın bildirim belirtecini sunucuya kaydeder. Kötüye kullanımı sınırlamak için bağlantının IP adresi değil, yalnız geri çevrilemez özeti iki saat tutulur.</p>
 <p>Saklama süreleri: uçuş bacakları inişten 24 saat sonra, uçuş durumları 7 gün sonra silinir; 90 gün kullanılmayan kimlik ve takip kayıtları da silinir. Canlı takibi kapattığında kimliğin ve bacakların sunucudan kaldırılır.</p>
+
+<h2>Uçağım nerede (isteğe bağlı)</h2>
+<p>Bir uçuşundan önce uçağının tescilini girersen, o tescil, uçağın ineceği meydan ve izlemenin başlayıp biteceği saat aralığı rastgele bir kimlikle sunucumuza gönderilir. Bildirim iznini verdiysen, uçağın inip inmediğini haber verebilmek için telefonunun Apple bildirim belirteci de kaydedilir. Uçuş numaran, adın, sicilin, ekibin ve otelin gönderilmez. Bunun için yakın eklemiş ya da canlı takibi açmış olman gerekmez.</p>
+<p>Sunucu uçağın nerede olduğunu Flightradar24'ten yalnız tescille sorar. Kayıt, uçak inince ya da izleme aralığı bitince en geç 30 dakika içinde silinir; tescili kendin sildiğinde de kaldırılır.</p>
 
 <h2>Sunucu ve hizmet sağlayıcılar</h2>
 <p>Veri yalnız şu hizmetlere, yalnız yukarıdaki işler için gider:</p>
 <ul>
-<li><b>Supabase</b> (sunucu, Frankfurt, Avrupa Birliği): paylaşımın şifreli içeriği ve canlı takip kayıtları.</li>
-<li><b>Flightradar24:</b> yalnız uçuş numarası ve tarih (uçuş durumu sorgusu).</li>
+<li><b>Supabase</b> (sunucu, Frankfurt, Avrupa Birliği): paylaşımın şifreli içeriği, canlı takip ve uçak izleme kayıtları.</li>
+<li><b>Flightradar24:</b> yalnız uçuş numarası ve tarih (uçuş durumu sorgusu) ya da uçak tescili (uçağın yeri sorgusu).</li>
 <li><b>Google (ML Kit):</b> ekran görüntüsünden yazı okuma özelliği. Görüntü ve yazı telefondan çıkmaz; ML Kit, Google'a yalnız özelliğin çalışmasıyla ilgili teknik veriler gönderir (cihaz modeli, iOS ve uygulama sürümü, kuruluma özel bir kimlik, hız ve hata bilgileri). Google bunları hata ayıklama ve aracı iyileştirmek için kullanır.</li>
-<li><b>Apple'ın bildirim servisi:</b> yakının telefonuna rötar bildirimi ve kilit ekranı kartı göndermek için bildirim belirteci.</li>
+<li><b>Apple'ın bildirim servisi:</b> yakının telefonuna rötar bildirimi ve kilit ekranı kartı, uçucunun telefonuna uçak bildirimi göndermek için bildirim belirteci.</li>
 </ul>
 <p>Bunların dışında hiçbir hizmetle veri paylaşılmaz.</p>
 
@@ -71,11 +75,12 @@
 
 <article id="en" lang="en">
 <h1>Uçucu — Privacy Policy</h1>
-<p class="date">Last updated: 29 October 2026</p>
+<p class="date">Last updated: 28 November 2026</p>
 <p>No account, no name or e-mail, no ads, no cross-app tracking; no data is sold. Roster files, the parsed schedule, logbook and settings stay on the device. Camera (pairing code) and photo (on-device text recognition with Google ML Kit) access are processed on the device; images and recognized text are never stored or sent.</p>
 <p>Optional sharing with a relative is end-to-end encrypted; the server (Supabase, Frankfurt, EU) only sees ciphertext and random IDs. Optional live flight tracking sends flight legs (flight number, airports, planned times) under a random ID — never names, crew or hotel — and the server queries Flightradar24 by flight number and date only.</p>
+<p>Optional aircraft watch: when you enter your aircraft's registration, the registration, its arrival airport, a time window and (if notifications are allowed) your push token are sent under a random ID; the server queries Flightradar24 by registration only and deletes the record within 30 minutes of landing or the end of the window.</p>
 <p>The follower's push notification token is stored to deliver delay alerts; only a one-way hash of the IP address is kept for two hours for rate limiting. Legs are deleted 24 h after arrival, flight status after 7 days, unused IDs and followers after 90 days; turning live tracking off removes them immediately. Deleting the app removes all on-device data.</p>
-<p>Data goes only to these services, only for the purposes above: Supabase (server, Frankfurt, EU), Flightradar24 (flight number and date only), Google ML Kit (technical diagnostics only: device model, OS and app version, a per-installation ID, latency and error codes, used by Google for debugging and improving the tool) and Apple Push Notification service (push token). No data is shared with any other service.</p>
+<p>Data goes only to these services, only for the purposes above: Supabase (server, Frankfurt, EU), Flightradar24 (flight number and date, or aircraft registration, only), Google ML Kit (technical diagnostics only: device model, OS and app version, a per-installation ID, latency and error codes, used by Google for debugging and improving the tool) and Apple Push Notification service (push token). No data is shared with any other service.</p>
 <p>Contact: <a href="mailto:ucucusupport@gmail.com">ucucusupport@gmail.com</a></p>
 </article>
 </main>
