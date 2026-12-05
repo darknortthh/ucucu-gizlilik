@@ -29,7 +29,7 @@
 
 <article id="tr">
 <h1>Uçucu — Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 28 Kasım 2026</p>
+<p class="date">Son güncelleme: 5 Aralık 2026</p>
 <p>Uçucu, uçucu ekibin kendi planını düzenli tutması ve istediği yakınlarıyla paylaşması için yapılmış bir uygulamadır. Hesap açmazsın; adını, e-postanı ya da telefon numaranı istemeyiz. Reklam yoktur, seni uygulamalar ya da siteler arasında izlemeyiz; hiçbir veri satılmaz ya da üçüncü taraflarla pazarlama için paylaşılmaz.</p>
 
 <h2>Telefonunda kalanlar</h2>
@@ -60,6 +60,7 @@
 <li><b>Flightradar24:</b> yalnız uçuş numarası ve tarih (uçuş durumu sorgusu) ya da uçak tescili (uçağın yeri sorgusu).</li>
 <li><b>Google (ML Kit):</b> ekran görüntüsünden yazı okuma özelliği. Görüntü ve yazı telefondan çıkmaz; ML Kit, Google'a yalnız özelliğin çalışmasıyla ilgili teknik veriler gönderir (cihaz modeli, iOS ve uygulama sürümü, kuruluma özel bir kimlik, hız ve hata bilgileri). Google bunları hata ayıklama ve aracı iyileştirmek için kullanır.</li>
 <li><b>Apple'ın bildirim servisi:</b> yakının telefonuna rötar bildirimi ve kilit ekranı kartı, uçucunun telefonuna uçak bildirimi göndermek için bildirim belirteci.</li>
+<li><b>ExchangeRate-API:</b> döviz kurları. Telefonun kurları bu hizmetten doğrudan çeker (kendiliğinden günde bir kez, sen yenilersen o an). İstekte senden hiçbir bilgi yoktur; hizmet yalnız her internet isteğinde olduğu gibi bağlantının IP adresini görür. Çekilen kurlar telefonunda saklanır.</li>
 </ul>
 <p>Bunların dışında hiçbir hizmetle veri paylaşılmaz.</p>
 
@@ -75,12 +76,12 @@
 
 <article id="en" lang="en">
 <h1>Uçucu — Privacy Policy</h1>
-<p class="date">Last updated: 28 November 2026</p>
+<p class="date">Last updated: 5 December 2026</p>
 <p>No account, no name or e-mail, no ads, no cross-app tracking; no data is sold. Roster files, the parsed schedule, logbook and settings stay on the device. Camera (pairing code) and photo (on-device text recognition with Google ML Kit) access are processed on the device; images and recognized text are never stored or sent.</p>
 <p>Optional sharing with a relative is end-to-end encrypted; the server (Supabase, Frankfurt, EU) only sees ciphertext and random IDs. Optional live flight tracking sends flight legs (flight number, airports, planned times) under a random ID — never names, crew or hotel — and the server queries Flightradar24 by flight number and date only.</p>
 <p>Optional aircraft watch: when you enter your aircraft's registration, the registration, its arrival airport, a time window and (if notifications are allowed) your push token are sent under a random ID; the server queries Flightradar24 by registration only and deletes the record within 30 minutes of landing or the end of the window.</p>
 <p>The follower's push notification token is stored to deliver delay alerts; only a one-way hash of the IP address is kept for two hours for rate limiting. Legs are deleted 24 h after arrival, flight status after 7 days, unused IDs and followers after 90 days; turning live tracking off removes them immediately. Deleting the app removes all on-device data.</p>
-<p>Data goes only to these services, only for the purposes above: Supabase (server, Frankfurt, EU), Flightradar24 (flight number and date, or aircraft registration, only), Google ML Kit (technical diagnostics only: device model, OS and app version, a per-installation ID, latency and error codes, used by Google for debugging and improving the tool) and Apple Push Notification service (push token). No data is shared with any other service.</p>
+<p>Data goes only to these services, only for the purposes above: Supabase (server, Frankfurt, EU), Flightradar24 (flight number and date, or aircraft registration, only), Google ML Kit (technical diagnostics only: device model, OS and app version, a per-installation ID, latency and error codes, used by Google for debugging and improving the tool), Apple Push Notification service (push token) and ExchangeRate-API (currency rates, fetched directly by the device once a day or when you refresh; the request carries no personal data, the provider sees only the connection's IP address). No data is shared with any other service.</p>
 <p>Contact: <a href="mailto:ucucusupport@gmail.com">ucucusupport@gmail.com</a></p>
 </article>
 </main>
